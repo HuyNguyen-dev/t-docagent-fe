@@ -1,0 +1,267 @@
+.ProseMirror {
+  outline: none !important;
+}
+
+.ProseMirror [data-section] {
+  scroll-margin-top: 20px;
+}
+
+.ProseMirror h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0 0 1rem 0;
+  color: #111827;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 0.5rem;
+}
+
+.dark .ProseMirror h1 {
+  color: #f9fafb;
+  border-bottom: 1px solid #4b5563;
+}
+
+.ProseMirror h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0 0 0.75rem 0;
+  color: #111827;
+}
+
+.dark .ProseMirror h2 {
+  color: #f9fafb;
+}
+
+.ProseMirror h3,
+.ProseMirror h4,
+.ProseMirror h5,
+.ProseMirror h6 {
+  font-size: 1rem;
+  font-weight: bold;
+  margin: 0 0 0.5rem 0;
+  color: #111827;
+}
+
+.dark .ProseMirror h3,
+.dark .ProseMirror h4,
+.dark .ProseMirror h5,
+.dark .ProseMirror h6 {
+  color: #f3f4f6;
+}
+
+.ProseMirror p {
+  margin: 0.75rem 0;
+  line-height: 1.6;
+  color: #374151;
+}
+
+.dark .ProseMirror p {
+  color: #d1d5db;
+}
+
+.ProseMirror ul {
+  list-style-type: disc;
+  margin-left: 1.5rem;
+  padding-left: 0;
+}
+
+.ProseMirror ol {
+  list-style-type: decimal;
+  margin-left: 1.5rem;
+  padding-left: 0;
+}
+
+.ProseMirror ul li,
+.ProseMirror ol li {
+  margin: 0.25rem 0;
+  padding-left: 0;
+  list-style-position: outside;
+  color: #374151;
+}
+
+.dark .ProseMirror ul li,
+.dark .ProseMirror ol li {
+  color: #d1d5db;
+}
+
+.ProseMirror ul ul {
+  list-style-type: circle;
+  margin: 0.25rem 0;
+}
+
+.ProseMirror ul ul ul {
+  list-style-type: square;
+}
+
+.ProseMirror ol ol {
+  list-style-type: lower-alpha;
+  margin: 0.25rem 0;
+}
+
+.ProseMirror ol ol ol {
+  list-style-type: lower-roman;
+}
+
+.ProseMirror strong {
+  font-weight: 600;
+  color: #111827;
+}
+
+.dark .ProseMirror strong {
+  color: #f9fafb;
+}
+
+.ProseMirror em {
+  font-style: italic;
+  color: #374151;
+}
+
+.dark .ProseMirror em {
+  color: #d1d5db;
+}
+
+.ProseMirror u {
+  text-decoration: underline;
+  color: #374151;
+}
+
+.dark .ProseMirror u {
+  color: #d1d5db;
+}
+
+.ProseMirror s {
+  text-decoration: line-through;
+  color: #6b7280;
+}
+
+.dark .ProseMirror s {
+  color: #9ca3af;
+}
+
+.ProseMirror code {
+  background-color: #f3f4f6;
+  padding: 0.125rem 0.25rem;
+  border-radius: 0.25rem;
+  font-family: "Courier New", monospace;
+  font-size: 0.875rem;
+  color: #374151;
+}
+
+.dark .ProseMirror code {
+  background-color: #374151;
+  color: #e5e7eb;
+}
+
+.ProseMirror a {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.dark .ProseMirror a {
+  color: #60a5fa;
+}
+
+.ProseMirror a:hover {
+  color: #1d4ed8;
+}
+
+.dark .ProseMirror a:hover {
+  color: #93c5fd;
+}
+
+.ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: #9ca3af;
+  pointer-events: none;
+  height: 0;
+}
+
+.dark .ProseMirror p.is-editor-empty:first-child::before {
+  color: #6b7280;
+}
+
+/* TipTap Container */
+.tiptap :first-child {
+  margin-top: 0;
+}
+
+.tiptap ul,
+.tiptap ol {
+  padding: 0 1rem;
+  margin: 1.25rem 1rem 1.25rem 0.4rem;
+}
+
+.tiptap ul li p,
+.tiptap ol li p {
+  margin-top: 0.25em;
+  margin-bottom: 0.25em;
+}
+
+.tiptap code {
+  background-color: #f3f4f6;
+  border-radius: 0.4rem;
+  color: #374151;
+  font-size: 0.85rem;
+  padding: 0.25em 0.3em;
+}
+
+.dark .tiptap code {
+  background-color: #374151;
+  color: #e5e7eb;
+}
+
+.tiptap pre {
+  background: #1f2937;
+  border-radius: 0.5rem;
+  color: #f9fafb;
+  font-family: "JetBrainsMono", monospace;
+  margin: 1.5rem 0;
+  padding: 0.75rem 1rem;
+}
+
+.dark .tiptap pre {
+  background: #111827;
+  color: #f9fafb;
+}
+
+.tiptap pre code {
+  background: none;
+  color: inherit;
+  font-size: 0.8rem;
+  padding: 0;
+}
+
+.tiptap mark {
+  background-color: #fef08a;
+  border-radius: 0.4rem;
+  box-decoration-break: clone;
+  padding: 0.1rem 0.3rem;
+  color: #1f2937;
+}
+
+.dark .tiptap mark {
+  background-color: #fbbf24;
+  color: #111827;
+}
+
+.tiptap blockquote {
+  border-left: 3px solid #d1d5db;
+  margin: 1.5rem 0;
+  padding-left: 1rem;
+  color: #374151;
+}
+
+.dark .tiptap blockquote {
+  border-left: 3px solid #4b5563;
+  color: #d1d5db;
+}
+
+.tiptap hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 2rem 0;
+}
+
+.dark .tiptap hr {
+  border-top: 1px solid #4b5563;
+}

@@ -1,0 +1,16 @@
+services:
+  app:
+    container_name: t-docagent-frontend
+    build:
+      context: .
+      target: runner
+      args:
+        NEXT_PUBLIC_API_BASE_URL: ${NEXT_PUBLIC_API_BASE_URL}
+    image: t-docagent-frontend:${TAG:-0.0.1}
+    ports:
+      - "7000:3000"
+    environment:
+      - NODE_ENV=production
+      - NEXT_PUBLIC_ENV=production
+      - NEXT_PUBLIC_API_BASE_URL=https://docagent.tmainnovation.vn/api/v1/
+    restart: unless-stopped
